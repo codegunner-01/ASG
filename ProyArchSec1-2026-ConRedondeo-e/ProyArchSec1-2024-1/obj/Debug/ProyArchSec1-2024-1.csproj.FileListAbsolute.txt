@@ -1,0 +1,93 @@
+C:\Users\01\Desktop\ProyArchSec1-2024-1\ProyArchSec1-2024-1\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe.config
+C:\Users\01\Desktop\ProyArchSec1-2024-1\ProyArchSec1-2024-1\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe
+C:\Users\01\Desktop\ProyArchSec1-2024-1\ProyArchSec1-2024-1\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.pdb
+C:\Users\01\Desktop\ProyArchSec1-2024-1\ProyArchSec1-2024-1\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.AssemblyReference.cache
+C:\Users\01\Desktop\ProyArchSec1-2024-1\ProyArchSec1-2024-1\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Form1.resources
+C:\Users\01\Desktop\ProyArchSec1-2024-1\ProyArchSec1-2024-1\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Properties.Resources.resources
+C:\Users\01\Desktop\ProyArchSec1-2024-1\ProyArchSec1-2024-1\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.GenerateResource.cache
+C:\Users\01\Desktop\ProyArchSec1-2024-1\ProyArchSec1-2024-1\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.CoreCompileInputs.cache
+C:\Users\01\Desktop\ProyArchSec1-2024-1\ProyArchSec1-2024-1\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.exe
+C:\Users\01\Desktop\ProyArchSec1-2024-1\ProyArchSec1-2024-1\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.pdb
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 - 2\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.AssemblyReference.cache
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 - 2\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Form1.resources
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 - 2\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Properties.Resources.resources
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 - 2\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.GenerateResource.cache
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 - 2\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.CoreCompileInputs.cache
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 - 2\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.exe
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 - 2\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.pdb
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 - 2\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe.config
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 - 2\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 - 2\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.pdb
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.AssemblyReference.cache
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Form1.resources
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Properties.Resources.resources
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.GenerateResource.cache
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.CoreCompileInputs.cache
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.exe
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.pdb
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe.config
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe
+C:\Users\01\Desktop\Compartir\001 NELSON 1 2024\OTROS\PRO1 124\ProyArchSec1-2024-1\PARA PASAR\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2 -sin-c_manual\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2 -sin-c_manual\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2 -sin-c_manual\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2 -sin-c_manual\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2 -sin-c_manual\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2 -sin-c_manual\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2 -sin-c_manual\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2 -sin-c_manual\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\PracRes\Archivos\ProyArchSec1-2024-1 -ConRedondeo - c2 -sin-c_manual\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\ProyArchSec1-2026-1-ConRedondeo\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\ProyArchSec1-2026-1-ConRedondeo\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\ProyArchSec1-2026-1-ConRedondeo\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\ProyArchSec1-2026-1-ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\ProyArchSec1-2026-1-ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\ProyArchSec1-2026-1-ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\ProyArchSec1-2026-1-ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\ProyArchSec1-2026-1-ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\ProyArchSec1-2026-1-ConRedondeo\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SI\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SI\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SI\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SI\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SI\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SI\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SI\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SI\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SI\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SG\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe.config
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SG\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SG\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\bin\Debug\ProyArchSec1-2024-1.pdb
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SG\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csprojResolveAssemblyReference.cache
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SG\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Form1.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SG\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1_2024_1.Properties.Resources.resources
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SG\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.csproj.GenerateResource.Cache
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SG\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.exe
+D:\U\Sem\Sem_2\INF120_MOLLO\1_2026\Parciales\ARCHIVOS\SG\ProyArchSec1-2026-ConRedondeo-e\ProyArchSec1-2024-1\obj\Debug\ProyArchSec1-2024-1.pdb
